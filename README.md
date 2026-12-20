@@ -1,4 +1,4 @@
-AI 375 Computer Vision - Assignment 2
+
 Small object detection with YOLOv8: pretrained baseline vs model fine-tuned on VisDrone
 
 RESULT (1,610 test-dev images, 6 shared classes)
